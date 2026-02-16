@@ -1,16 +1,29 @@
 @media (max-width: 480px) {
 
-    header {
-        .list-microsoft {
-            display: none;
-        }
+   header .list-microsoft {
+  display: none;
+}
 
-        .list-microsoft-responsive {
-            display: block;
-        }
+header .list-microsoft-responsive {
+  display: block;
+}
+
+header {
+  position: relative;
+  z-index: 9999;
+  overflow: visible;
+}
+
+header .list-microsoft-responsive {
+  position: relative;
+  z-index: 9999;
+}
+
+header .list-microsoft-responsive .dropdown-menu {
+  z-index: 9999;
+}
 
 
-    }
 
       
     .slide {
